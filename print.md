@@ -1,0 +1,2 @@
+print prints out all thing that come after it in the code EX/ "print hello world" would print hello world to the console.
+you do not need to use () for prints. use variable quotation to print variables.  Syntax is "print" and "Print".
