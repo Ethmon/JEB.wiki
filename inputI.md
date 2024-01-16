@@ -1,0 +1,1 @@
+inputI is a command that takes and input of an int and sets the variable following the command to that value, this variant is only for integers. the integer must all ready be instantiated for this to work. EX/ "int x;inputI x" 
